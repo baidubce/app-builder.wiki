@@ -14,5 +14,8 @@
 
 # Q2
 ## AppBuilder AgentBuilder OpenAPI
+- 支持通过SDK创建AppBuilder的AgentBuilder，包括定义RAG相关配置、自定义工具、官方提供工具配置等
+
 ## AgentOps相关，包括部署、Tracing、Profiling
+- 通过命令行的方式进行Agent服务的部署，提供部署服务的可观测能力
  
